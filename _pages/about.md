@@ -65,6 +65,7 @@ I graduated from [Khalifa University](https://www.ku.ac.ae/) with a master's deg
 
 
 # 📝 Publications
+- *2026.01*: [**An Interpretable TCN–Transformer Framework for Lithium‐Ion Battery State of Health Estimation Using SHAP Analysis**](https://onlinelibrary.wiley.com/doi/full/10.1002/qre.70155) accepted by **Quality and Reliability Engineering International**
 - *2025.12*: [**SDN-MG25: A Comprehensive Dataset for Cybersecurity Analysis in Software Defined Networking-Enabled Microgrid Systems**](https://ieeexplore.ieee.org/document/11271830) accepted by **IEEE Open Journal of the Computer Society**
 - *2025.10*: [**Battery SOH Prediction Under Different Conditions via MBLSTM and Itransformer With Anomaly Detection and Explainability**](https://ieeexplore.ieee.org/abstract/document/11217227) accepted by **IEEE Open Journal of the Computer Society**
 - *2025.07*: [**Evolving Explainable Artificial Intelligence for electroencephalography-based mental health classification in digital twin systems**](https://www.sciencedirect.com/science/article/abs/pii/S1570870525002124) accepted by **Ad Hoc Networks**
