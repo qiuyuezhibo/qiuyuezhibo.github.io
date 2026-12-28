@@ -15,12 +15,12 @@ redirect_from:
         {{ site.author.location }}
       </div>
       <h1 id="name">{{ site.author.name }}</h1>
-      <p class="lead">I’m a network modelling engineer at <a href="https://www.essentialenergy.com.au/">Essential Energy</a> and a PhD candidate in Computer Science at <a href="https://www.unsw.edu.au/canberra">UNSW Canberra</a>.</p>
-      <p>I study how to distinguish cyberattacks from electrical disturbances in microgrids. I build datasets that pair network traffic with power measurements and use explainable AI to understand what a model detects.</p>
+      <p class="lead">I’m a network modelling engineer at <a href="#essential-energy">Essential Energy</a> and a PhD candidate in Computer Science at <a href="https://www.unsw.edu.au/canberra">UNSW Canberra</a>.</p>
+      <p>I work on electricity distribution models and the quality of the data behind them. My PhD research uses explainable AI to distinguish cyberattacks from electrical disturbances in microgrids.</p>
       <div class="contacts">
         <a class="email" href="mailto:{{ site.author.email }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email me</a>
-        <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
         <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+        <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
         <a href="https://github.com/{{ site.author.github }}">GitHub</a>
       </div>
     </div>
@@ -37,37 +37,26 @@ redirect_from:
     </div>
   </section>
 
-  <div class="research-band">
-    <section class="wrap block" id="research">
-      <span id="-projects" class="anchor"></span>
-      <div class="section-heading"><h2>Microgrid datasets</h2><span class="caption">Research · IEEE DataPort</span></div>
-      <div class="data-pair">
-        <article>
-          <svg class="diagram" viewBox="0 0 160 60" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-            <path d="M8 30h26m0-18v36m0-36h42m-42 36h42m8-36h33v36H84m33-18h35M53 12V3m0 45v9"/>
-            <g fill="#edf4f1"><rect x="71" y="5" width="20" height="14" rx="3"/><rect x="71" y="41" width="20" height="14" rx="3"/><circle cx="34" cy="30" r="4"/><circle cx="117" cy="30" r="4"/></g>
-            <path d="M76 12h10M76 48h10"/><g fill="#be653b" stroke="none"><circle cx="8" cy="30" r="4"/><circle cx="152" cy="30" r="4"/></g>
-          </svg>
-          <h3>SDN-MG25</h3>
-          <p>We recorded network flows, controller activity and power measurements on a microgrid with software-defined networking. The data lets researchers trace an event across the network and the grid.</p>
-          <div class="resource-links"><a href="https://doi.org/10.21227/CNTK-RK25">View dataset</a><a href="https://ieeexplore.ieee.org/document/11271830">Read paper</a></div>
-        </article>
-        <article>
-          <svg class="diagram" viewBox="0 0 160 60" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-            <path d="M5 30h150M31 4v52M80 4v52M129 4v52" stroke-dasharray="2 4" opacity=".48"/>
-            <path d="M5 30Q17 2 29 30T53 30T77 30T101 30T125 30T149 30"/>
-            <path d="M5 46H30V13h25v33h25V13h25v33h25V13h20" opacity=".6"/>
-            <g fill="#be653b" stroke="none"><circle cx="30" cy="13" r="3.8"/><circle cx="80" cy="46" r="3.8"/><circle cx="130" cy="13" r="3.8"/></g>
-          </svg>
-          <h3>UNSW-MG24</h3>
-          <p>We collected data from microgrid testbeds under normal operation and during cyberattacks. Researchers can use these records to test how well intrusion detection methods distinguish the two.</p>
-          <div class="resource-links"><a href="https://doi.org/10.21227/Q9TD-3F09">View dataset</a><a href="https://ieeexplore.ieee.org/document/10976542">Read paper</a></div>
-        </article>
+  <section id="essential-energy" aria-labelledby="employer">
+    <div class="wrap block industry">
+      <div class="role">
+        <h2 id="employer">Essential Energy</h2>
+        <p>Engineer, Network Modelling</p>
+        <span class="date">May 2026 – Present · Full-time</span>
+        <span>Queanbeyan, NSW, Australia</span>
+        <a href="https://www.essentialenergy.com.au/about-us/our-network-area">About the network</a>
       </div>
-    </section>
-  </div>
+      <div class="work">
+        <h3>Distribution network modelling</h3>
+        <p>I build, maintain and validate models of the electricity distribution network. I convert PSS SINCAL models into Common Information Model (CIM) data that conforms to the <a href="https://webstore.iec.ch/en/publication/34213" title="Common Distribution Power System Model, IEC 61968-13">CDPSM profile</a>.</p>
+        <h3>Data quality assurance</h3>
+        <p>I use Python and SQL in Databricks to automate quality checks on the converted data and flag inconsistencies for review.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="wrap block" id="publications">
+    <span class="anchor" id="research"></span><span class="anchor" id="-projects"></span>
     <span class="anchor" id="-publications"></span><span class="anchor" id="-submitted-papers"></span>
     <div class="section-heading"><h2>Publications</h2><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></div>
     <div class="paper-tools">
@@ -78,7 +67,10 @@ redirect_from:
       {% for paper in site.data.publications %}
       <li>
         <span class="date">{{ paper.date | escape }}</span>
-        <div><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a><p>{{ paper.venue | escape }}</p></div>
+        <div>
+          <a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a>
+          <p>{{ paper.venue | escape }}{% if paper.dataset %} · <a href="{{ paper.dataset | escape }}">Dataset on IEEE DataPort</a>{% endif %}</p>
+        </div>
       </li>
       {% endfor %}
     </ol>
@@ -91,9 +83,8 @@ redirect_from:
   <div class="wrap block split">
     <section id="experience">
       <span class="anchor" id="-experiences"></span>
-      <h2>Experience</h2>
+      <h2>Academic roles</h2>
       <div class="timeline">
-        <div><span class="date">May 2026 – Present · Full-time</span><h3>Engineer, Network Modelling</h3><p>Essential Energy · Queanbeyan, NSW</p></div>
         <div><span class="date">2026 – Present · Part-time</span><h3>Technical Officer</h3><p>UNSW Canberra</p></div>
         <div><span class="date">Jul – Dec 2025</span><h3>Tutor, Control Systems</h3><p>Australian National University · ENGN3223/6223</p></div>
         <div><span class="date">Sep 2023 – Feb 2024</span><h3>Research Assistant</h3><p>City University of Hong Kong</p></div>

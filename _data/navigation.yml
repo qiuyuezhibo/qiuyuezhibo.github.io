@@ -1,9 +1,9 @@
 main:
-  - title: "Research"
-    url: "#research"
+  - title: "Essential Energy"
+    url: "#essential-energy"
   - title: "Publications"
     url: "#publications"
-  - title: "Experience"
+  - title: "Academic roles"
     url: "#experience"
   - title: "Education"
     url: "#education"
