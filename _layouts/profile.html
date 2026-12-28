@@ -13,7 +13,7 @@
   <meta property="og:image" content="{{ site.url }}/{{ site.author.avatar }}">
   <link rel="canonical" href="{{ site.url }}/">
   <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
-  <link rel="stylesheet" href="/assets/css/profile.css">
+  <link rel="stylesheet" href="/assets/css/profile.css?v={{ site.github.build_revision | default: '487ff93' }}">
   <script src="/assets/js/profile.js" defer></script>
 </head>
 <body id="about-me">
@@ -48,18 +48,15 @@
         </div>
       </div>
       <noscript>JavaScript is required to display this map. This visit was not counted.</noscript>
-      <div class="notice">
-        <details id="privacy">
-          <summary>How visits are counted</summary>
-          <p>This map counts page views, so refreshing can count again. Each dot represents a country or region. Locations are estimates and can be inaccurate, especially on mobile networks or VPNs.</p>
-          <p>For counted visits, your browser contacts <a href="https://www.geojs.io/privacy/">GeoJS</a> to estimate your city from your IP address. It sends only a country code and city name in the request body to the statistics service on ChatGPT Sites and Cloudflare. These services receive your network address when you connect.</p>
-          <p>The statistics database stores daily totals by country or region and city, without IP addresses or individual visit logs. Only the site owner can see city totals. Each new view clears totals older than 90 days.</p>
-          <p>There are no tracking cookies or GPS requests. Do Not Track and Global Privacy Control are respected. Your preference below is saved only in this browser.</p>
+      <div class="map-footer">
+        <div id="privacy">
           <label><input id="opt-out" type="checkbox"> Exclude future visits from this browser</label>
           <span id="preference" role="status"></span>
-          <p><a href="{{ site.visitor_statistics | escape }}/" rel="nofollow noreferrer">Site owner sign-in</a></p>
-        </details>
-        <a href="https://www.naturalearthdata.com/">Map data by Natural Earth</a>
+        </div>
+        <div class="map-links">
+          <a href="https://www.naturalearthdata.com/">Map data by Natural Earth</a>
+          <a href="{{ site.visitor_statistics | escape }}/" rel="nofollow noreferrer">Site owner sign-in</a>
+        </div>
       </div>
     </section>
     {% endif %}

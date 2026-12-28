@@ -29,10 +29,10 @@ h2 { font-size: clamp(2.05rem,3.2vw,2.65rem); letter-spacing: -.036em }
 .skip { position: fixed; z-index: 20; top: 4px; left: -100vw; padding: 8px; background: white }
 .skip:focus { left: 8px }
 .mast { position: sticky; top: 0; background: #fff; z-index: 10; border-bottom: 1px solid var(--rule) }
-.mast-inner, .brand, nav, .menu, .contacts, .email, .place, .section-heading, .paper-tools, .footer-inner, .outlets, .notice, .paper-actions {
+.mast-inner, .brand, nav, .menu, .contacts, .email, .place, .section-heading, .paper-tools, .footer-inner, .outlets, .map-footer, .map-links, .paper-actions {
   display: flex; align-items: center; gap: 1rem
 }
-.mast-inner, .section-heading, .paper-tools, .footer-inner, .notice { justify-content: space-between }
+.mast-inner, .section-heading, .paper-tools, .footer-inner, .map-footer { justify-content: space-between }
 .mast-inner { min-height: 76px }
 .brand { font-weight: 650; font-size: 1.15rem; letter-spacing: -.025em; gap: 12px; color: var(--ink); white-space: nowrap }
 nav { font-size: .96rem; font-weight: 500; gap: clamp(22px,2.8vw,40px) }
@@ -56,12 +56,14 @@ nav a:hover, nav a[aria-current] { color: var(--green); text-decoration: underli
 .block { padding-block: 58px; position: relative }
 .section-heading { margin-bottom: 28px; align-items: baseline; flex-wrap: wrap }
 .section-heading a, .role a { font-size: .98rem; font-weight: 600 }
-.caption, .date, .paper-tools, .paper-actions, .notice, .outlets { font-size: .92rem; color: var(--muted) }
+.caption, .date, .paper-tools, .paper-actions, .map-footer, .outlets { font-size: .92rem; color: var(--muted) }
 .date { font: .92rem/1.6 var(--mono); font-variant-numeric: tabular-nums; letter-spacing: -.045em }
-#essential-energy { background: var(--paper); border-block: 1px solid #e1ebe8 }
+#industry-experience { background: var(--paper); border-block: 1px solid #e1ebe8 }
 .industry { display: grid; grid-template-columns: 35% 1fr; align-items: start }
+.industry h2 { grid-column: 1 / -1; margin-bottom: 28px }
 .role { padding-right: 24px }
-.role p { color: var(--green); margin: 14px 0; font-size: 1.12rem; font-weight: 600; line-height: 1.4 }
+.role h3 { font: 600 1.3rem/1.3 var(--sans); letter-spacing: -.02em }
+.role p { color: var(--green); margin: 6px 0 14px; font-size: 1.12rem; font-weight: 600; line-height: 1.4 }
 .role span { display: block; font-size: .96rem; color: var(--muted) }
 .role a { display: inline-block; margin-top: 19px }
 .work { border-left: 1px solid #c4d7d2; padding-left: clamp(28px,4vw,56px) }
@@ -115,11 +117,11 @@ details p { margin: 8px 0; max-width: 83ch }
 #countries button:hover, #countries .chosen { color: #0c504d; background: var(--paper) }
 #countries button:focus-visible { outline-offset: -2px }
 #map-state { font-size: 1rem }
-.notice { margin-top: 26px; align-items: baseline; flex-wrap: wrap; gap: 8px }
-.notice > a { color: var(--muted) }
-.notice summary { font-weight: 400; font-size: inherit }
-.notice details[open] { flex-basis: 100% }
-.notice label { display: block; font-size: 1rem; color: var(--body); cursor: pointer }
+.map-footer { margin-top: 26px; align-items: baseline; flex-wrap: wrap; gap: 12px 24px }
+.map-links { gap: 6px 22px; flex-wrap: wrap }
+.map-links a { color: inherit }
+.map-footer label { display: flex; align-items: center; cursor: pointer }
+#preference { display: block }
 #opt-out { accent-color: var(--green); height: 17px; width: 17px; vertical-align: middle; margin: 0 8px 0 0 }
 footer { background: var(--paper); border-top: 1px solid var(--rule) }
 .footer-inner { padding-block: 25px; flex-wrap: wrap }
@@ -164,8 +166,9 @@ footer { background: var(--paper); border-top: 1px solid var(--rule) }
   .block { padding-block: 36px }
   .section-heading { gap: 6px 14px; margin-bottom: 20px }
   .industry, .split, .atlas { grid-template-columns: 1fr; gap: 26px }
+  .industry h2 { margin: 0 }
   .role { padding: 0 }
-  .role p { margin: 10px 0 }
+  .role p { margin: 4px 0 10px }
   .role a { margin-top: 10px }
   .work { padding: 22px 0 0; border-left: none; border-top: 1px solid #c4d7d2 }
   .work h3 { font-size: 1.12rem }

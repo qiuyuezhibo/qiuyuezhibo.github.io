@@ -15,7 +15,7 @@ redirect_from:
         {{ site.author.location }}
       </div>
       <h1 id="name">{{ site.author.name }}</h1>
-      <p class="lead">I’m a network modelling engineer at <a href="#essential-energy">Essential Energy</a> and a PhD candidate in Computer Science at <a href="https://www.unsw.edu.au/canberra">UNSW Canberra</a>.</p>
+      <p class="lead">I’m a network modelling engineer at <a href="#industry-experience">Essential Energy</a> and a PhD candidate in Computer Science at <a href="https://www.unsw.edu.au/canberra">UNSW Canberra</a>.</p>
       <p>I work on electricity distribution models and the quality of the data behind them. My PhD research uses explainable AI to distinguish cyberattacks from electrical disturbances in microgrids.</p>
       <div class="contacts">
         <a class="email" href="mailto:{{ site.author.email }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email me</a>
@@ -37,10 +37,11 @@ redirect_from:
     </div>
   </section>
 
-  <section id="essential-energy" aria-labelledby="employer">
-    <div class="wrap block industry">
+  <section id="industry-experience" aria-labelledby="industry-title">
+    <div class="wrap block industry" id="essential-energy">
+      <h2 id="industry-title">Industry Experience</h2>
       <div class="role">
-        <h2 id="employer">Essential Energy</h2>
+        <h3>Essential Energy</h3>
         <p>Engineer, Network Modelling</p>
         <span class="date">May 2026 – Present · Full-time</span>
         <span>Queanbeyan, NSW, Australia</span>
