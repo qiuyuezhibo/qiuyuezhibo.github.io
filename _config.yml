@@ -7,7 +7,9 @@
 
 # Site Settings
 title                    : "Zhibo Zhang"
-description              : "A Phd student at UNSW, Canberra. Focusing on cyber-physical systems and smart grid"
+description              : "Zhibo Zhang is a network modelling engineer at Essential Energy and a PhD candidate at UNSW Canberra. His research focuses on microgrid cybersecurity and explainable AI."
+url                      : "https://qiuyuezhibo.github.io"
+visitor_statistics       : "https://zhibo-zhang-visitors.afloathawthorn512.chatgpt.site"
 repository               : "qiuyuezhibo/qiuyuezhibo.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,11 +25,11 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Zhibo Zhang"
   avatar           : "images/Zhibo_Zhang_white.jpg"
-  bio              : "University of New South Wales, Phd student"
+  bio              : "Network Modelling Engineer at Essential Energy and PhD candidate at UNSW Canberra"
   location         : "Canberra, Australia"
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com.hk/citations?user=Cb9-xKcAAAAJ&hl"
+  googlescholar    : "https://scholar.google.com/citations?user=Cb9-xKcAAAAJ&hl=en"
   email            : "zhibo.zhang3@unsw.edu.au"
   researchgate     : "https://www.researchgate.net/profile/Zhibo-Zhang-26"
   uri              :
@@ -43,7 +45,7 @@ author:
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "zhibo-zhang-2171b6220"
+  linkedin         : "zhibo-zhang-1161912b6"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
   orcid            : "https://orcid.org/0000-0003-1186-4990"
   pinterest        :

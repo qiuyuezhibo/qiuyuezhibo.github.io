@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>{{ site.title | escape }} | Network modelling and microgrid security</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <meta property="og:title" content="{{ site.title | escape }} | Network modelling and microgrid security">
+  <meta property="og:description" content="{{ site.description | escape }}">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="{{ site.url }}/">
+  <meta property="og:image" content="{{ site.url }}/{{ site.author.avatar }}">
+  <link rel="canonical" href="{{ site.url }}/">
+  <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
+  <link rel="stylesheet" href="/assets/css/profile.css">
+  <script src="/assets/js/profile.js" defer></script>
+</head>
+<body id="about-me">
+  <a class="skip" href="#intro">Skip to content</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="#about-me"><img src="/assets/mark.svg" width="34" height="34" alt="">{{ site.author.name }}</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="links" hidden>Menu
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
+      </button>
+      <nav id="links" aria-label="Main">
+        {% for link in site.data.navigation.main %}
+        <a href="{{ link.url }}">{{ link.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main id="intro">
+    {{ content }}
+    {% if site.visitor_statistics and page.analytics != false %}
+    <section id="visitors" class="wrap block" data-service="{{ site.visitor_statistics | escape }}" data-site="{{ site.url | escape }}">
+      <div class="section-heading"><h2>Visitor map</h2><span class="caption">Last 30 days · UTC</span></div>
+      <div class="atlas">
+        <div class="chart">
+          <svg id="world" viewBox="0 0 960 470" role="img" aria-label="Map of page views by country or region. Counts are also listed alongside the map."></svg>
+          <div id="tooltip" role="tooltip" hidden></div>
+        </div>
+        <div class="rank">
+          <span class="caption" id="summary" aria-live="polite">Page views by country or region</span>
+          <p id="map-state" role="status">Loading visitor map…</p>
+          <ol id="countries" aria-label="Page views by country or region"></ol>
+        </div>
+      </div>
+      <noscript>JavaScript is required to display this map. This visit was not counted.</noscript>
+      <div class="notice">
+        <details id="privacy">
+          <summary>How visits are counted</summary>
+          <p>This map counts page views, so refreshing can count again. Each dot represents a country or region. Locations are estimates and can be inaccurate, especially on mobile networks or VPNs.</p>
+          <p>For counted visits, your browser contacts <a href="https://www.geojs.io/privacy/">GeoJS</a> to estimate your city from your IP address. It sends only a country code and city name in the request body to the statistics service on ChatGPT Sites and Cloudflare. These services receive your network address when you connect.</p>
+          <p>The statistics database stores daily totals by country or region and city, without IP addresses or individual visit logs. Only the site owner can see city totals. Each new view clears totals older than 90 days.</p>
+          <p>There are no tracking cookies or GPS requests. Do Not Track and Global Privacy Control are respected. Your preference below is saved only in this browser.</p>
+          <label><input id="opt-out" type="checkbox"> Exclude future visits from this browser</label>
+          <span id="preference" role="status"></span>
+          <p><a href="{{ site.visitor_statistics | escape }}/" rel="nofollow noreferrer">Site owner sign-in</a></p>
+        </details>
+        <a href="https://www.naturalearthdata.com/">Map data by Natural Earth</a>
+      </div>
+    </section>
+    {% endif %}
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#about-me"><img src="/assets/mark.svg" alt="" width="26" height="26">{{ site.author.name }}</a>
+      <div class="outlets">
+        <a href="mailto:{{ site.author.email }}">Email</a>
+        <a href="{{ site.author.orcid }}">ORCID</a>
+        <a href="{{ site.author.researchgate }}">ResearchGate</a>
+        <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+        <a href="#about-me">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

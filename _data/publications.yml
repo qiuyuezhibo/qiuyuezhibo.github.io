@@ -1,0 +1,105 @@
+# Dates are acceptance months. Add new entries at the top.
+- date: "Oct 2026"
+  title: "Genetic Feature Optimization for Interpretable Cyber-Physical Event Recognition in Power Networks"
+  venue: "Computers, Materials & Continua"
+  url: "https://doi.org/10.32604/cmc.2026.091094"
+
+- date: "Aug 2026"
+  title: "Collaborative Explainable AI for EEG Mental Health Monitoring with Constrained QA-Tuned LLM Alignment"
+  venue: "Journal of King Saud University Computer and Information Sciences"
+  url: "https://doi.org/10.1007/s44443-026-01205-4"
+
+- date: "Jan 2026"
+  title: "An Interpretable TCN–Transformer Framework for Lithium‐Ion Battery State of Health Estimation Using SHAP Analysis"
+  venue: "Quality and Reliability Engineering International"
+  url: "https://onlinelibrary.wiley.com/doi/full/10.1002/qre.70155"
+
+- date: "Dec 2025"
+  title: "SDN-MG25: A Comprehensive Dataset for Cybersecurity Analysis in Software Defined Networking-Enabled Microgrid Systems"
+  venue: "IEEE Open Journal of the Computer Society"
+  url: "https://ieeexplore.ieee.org/document/11271830"
+
+- date: "Oct 2025"
+  title: "Battery SOH Prediction Under Different Conditions via MBLSTM and Itransformer With Anomaly Detection and Explainability"
+  venue: "IEEE Open Journal of the Computer Society"
+  url: "https://ieeexplore.ieee.org/abstract/document/11217227"
+
+- date: "Jul 2025"
+  title: "Evolving Explainable Artificial Intelligence for electroencephalography-based mental health classification in digital twin systems"
+  venue: "Ad Hoc Networks"
+  url: "https://www.sciencedirect.com/science/article/abs/pii/S1570870525002124"
+
+- date: "Jul 2025"
+  title: "A Comprehensive Survey on the Usage of Machine Learning to Detect False Data Injection Attacks in Smart Grids"
+  venue: "IEEE Open Journal of the Computer Society"
+  url: "https://ieeexplore.ieee.org/document/11063250"
+
+- date: "Apr 2025"
+  title: "UNSW-MG24: A Heterogeneous Dataset for Cybersecurity Analysis in Realistic Microgrid Systems"
+  venue: "IEEE Open Journal of the Computer Society"
+  url: "https://ieeexplore.ieee.org/document/10976542"
+
+- date: "Apr 2025"
+  title: "A survey on resilient microgrid system from cybersecurity perspective"
+  venue: "Applied Soft Computing"
+  url: "https://www.sciencedirect.com/science/article/pii/S1568494625003990"
+
+- date: "Oct 2024"
+  title: "A Method for Battery SoH Estimation Based on K-means and LightGBM algorithm"
+  venue: "6th International Conference on System Reliability and Safety Engineering (SRSE)"
+  url: "https://ieeexplore.ieee.org/abstract/document/10772504"
+
+- date: "Sep 2024"
+  title: "Enhancing Reliability and Performance of Load Frequency Control in Aging Multi-Area Power Systems under Cyber-Attacks"
+  venue: "Applied Sciences"
+  url: "https://www.mdpi.com/2076-3417/14/19/8631"
+
+- date: "Aug 2024"
+  title: "Experimental Demonstration of Risks and Influences of Cyber Attacks on Wireless Communication in Microgrids"
+  venue: "21st Annual International Conference on Privacy, Security and Trust (PST)"
+  url: "https://ieeexplore.ieee.org/abstract/document/10788082"
+
+- date: "Aug 2024"
+  title: "Towards SAR Automatic Target Recognition: Multi-Category SAR Image Classification Based on Light Weight Vision Transformer"
+  venue: "21st Annual International Conference on Privacy, Security and Trust (PST)"
+  url: "https://ieeexplore.ieee.org/abstract/document/10788067"
+
+- date: "Jul 2024"
+  title: "A hybrid stacking model for enhanced short-term load forecasting"
+  venue: "Electronics"
+  url: "https://www.mdpi.com/2079-9292/13/14/2719"
+
+- date: "Jun 2024"
+  title: "Research on Older Adults’ Interaction with E-Health Interface Based on Explainable Artificial Intelligence"
+  venue: "International Conference on Human-Computer Interaction (HCII)"
+  url: "https://link.springer.com/chapter/10.1007/978-3-031-61546-7_3"
+
+- date: "Oct 2023"
+  title: "A Robust Adversary Detection-Deactivation Method for Metaverse-Oriented Collaborative Deep Learning"
+  venue: "IEEE Sensors Journal"
+  url: "https://ieeexplore.ieee.org/abstract/document/10295380"
+
+- date: "Jul 2023"
+  title: "Reputation-Based Federated Learning Defense to Mitigate Threats in EEG Signal Classification"
+  venue: "International Conference on Computer and Automation Engineering (ICCAE 2024)"
+  url: "https://ieeexplore.ieee.org/abstract/document/10569874"
+
+- date: "Feb 2023"
+  title: "Explainable Data Poison Attacks on Human Emotion Evaluation Systems based on EEG Signals"
+  venue: "IEEE Access"
+  url: "https://ieeexplore.ieee.org/abstract/document/10045653"
+
+- date: "Jan 2023"
+  title: "Multi-Feature Data Fusion Based Load Forecasting of Electric Vehicle Charging Stations Using Deep Learning Model"
+  venue: "Energies"
+  url: "https://www.mdpi.com/1996-1073/16/3/1309"
+
+- date: "Aug 2022"
+  title: "Explainable Artificial Intelligence to Detect Image Spam Using Convolutional Neural Network"
+  venue: "International Conference on Cyber Resilience (ICCR 2022)"
+  url: "https://ieeexplore.ieee.org/abstract/document/9995839"
+
+- date: "Aug 2022"
+  title: "Explainable Artificial Intelligence Applications in Cyber Security: State-of-the-Art in Research"
+  venue: "IEEE Access"
+  url: "https://ieeexplore.ieee.org/abstract/document/9875264"
